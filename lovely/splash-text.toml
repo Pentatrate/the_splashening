@@ -1,0 +1,514 @@
+[manifest]
+dump_lua = true
+priority = 0
+version = "1.0.0"
+
+# Adds more splashes ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''-- is cranky real?'''
+payload = '''
+local additionalSplashes = {
+	-- Gotchfutchian
+	"Alien crater, Cranky invader!",
+	"now thats quality!",
+	"Sync your levels!",
+	"æ",
+	"me witnessing horrors beyond my comprehension {i dont get it}",
+	"You never... FREAKING... LISTEEEEEENN!!!!!",
+	"Up, down, up, down, beat your lemon-blocks!",
+	"Urgh, Curse You!",
+	"Give me that block!",
+	"I came back to beat the blocks.",
+	"candace im sorry",
+	"WARNING: Conga Line In Progress!",
+	"Reanimate!",
+	"Rea! Dy! Get! Set!",
+	"One Miss, Too Late, Three Barelies, For Me.",
+	":cat2:",
+	"You are not in the crankdoers file, this incedent will be reported.",
+	"Turn off anti-aliasing!",
+	"his name is p.delete you should set him to true",
+	[[Whats the song that goes "Waaaa, Waa Waa Waaa"?]],
+	"Beatblock goes boop boop beep, somethin' ain't right here!",
+	"did someone say it go i heard it go",
+	"19,742 bytes!",
+	"Don't Hold Back!",
+	"Embrace the Spiral!",
+	"sevcon these blocks",
+	"[font=terminal]I THINK IVE RUN TOO FAR\nI COLLAPSE BY THE[font=main] bed\n[font=main][rotateY=3.2]ZZZ...",
+	":3333",
+	"OUGH I NEED A MEDIC BAG",
+
+	-- Pentatrate
+	"since i have an autoupdating system in place, adding even more splash text is no problem at all",
+	"Sponsored by [rotateY=1]Penta's Beattools[rotateY=0]!",
+	"Sponsored by [rotateY=1]Beattools[rotateY=0]!",
+	"Sponsored by [rotateY=1]Utilitools[rotateY=0]!",
+	"This collab is sponsored by Penta's Beattools. Have you ever been in need of things the editor just won't provide ? Well, with Penta's Beattools, many things, such as a particle generator, a bpm corrector, and many more become available to you !\nClick the download link in the description and use code \"WHENP16FL7\" to get 50% off on your first purchase !", -- originally from whenpigfly
+	"We won't let the devs take us for fools:\nthis is clearly sponsored by Penta's Beattools.", -- originally from K4kadu
+	"Self-advertising is my forte\n- Penta",
+	"Oh I'm beating it.\nOh I'm beating it.\nI'm beating my block right now.\nOh I'm beating it.\nOh I'm beating it.\nI'm beating my block right now.",
+	"Oh I'm blowing it.\nOh I'm blowing it.\nI'm blowing my fuse right now.\nOh I'm blowing it.\nOh I'm blowing it.\nI'm blowing my fuse right now.",
+	"How do you spell \"Nitteuk\"?",
+	"Disqualify Bliss",
+	"Bliss knows the best way to prepare for a tournament",
+	"Are you watching reels?", -- Bliss watched reels in prep for BBT 2025 and lost because of it, who would have thought
+	"Hydrogen _Play_ vs coughing Tunne",
+	"Update your Beattools, dammit!",
+	"Our BEATBLOCK had a saying:\n\"When something Crashes,\nit's usually the Beattools\"",
+	"Is it yummy?",
+	"Is it done?",
+	"I crave progress",
+	"Elite ball knowledge",
+	"No elite ball knowledge",
+	"Want to see penta's balls?\n[offset=50][font=undocrash]Disclaimer: Penta's balls is a shader",
+	"\"I have too much decency to be a rich brown color[font=undocrash] (edited)[font=digitalDisco]\ni need not look like a turd\"\n - Mio, looking like a turd",
+	"Hows the logic going", -- I'm still not done :'c
+	"What the fuck is a drogen",
+	"(drogen is german and literally translates to drugs)\n(thats why kak replied in german with straße, which literally translates to road)",
+	"\"she shade my balls till I'm penta ?\"\n- Cyt",
+	"Shrek in beatblock?",
+	"\"I theoretically went to bed around 3 hours ago\"\n- Kakadu",
+	"Jumpbeats!",
+	"Dshambbeets",
+	"Solve your skill issue with a skill solution!",
+	"Love cats? I have the right level for you!\n[offset=50][font=undocrash]Ultimate, obviously",
+	"Beattools is incompatible with Beatblock", -- originally from mawl
+	"oh hello, good-looking!\n[font=terminalTall]omfg stop sounding like the manscape ad :skull:\n[font]:skull:\nlol elitwe also doesn't like it when i say that",
+	"wuh",
+	"(ive tested all fonts in my editor guide, none of them support thunbsup)",
+	"i still take suggestions btw, i will react with thumbsup if they have been implemented in the next update",
+
+	-- pies of lies
+	"craftable with 8 bees and a cranky!",
+	"use hard hats when its raining. especially when swords are coming from the sky!",
+	"drink uranium",
+	"I GO THROUGH YOU LIKE A MOTHER[glitchtextchangerate=5][glitchslow=100]ERR[glitchslow]ING MINEHOLD!",
+	"now in strange color that eases your eyes",
+	"WARNING! this disc is for the CRAN-KY only!",
+	"at the core of a strategy called the '999 notes'",
+	"RECONSTRUCT WHAT?!",
+	"eat sponges",
+	"check out my costumes in the steam workshop! - PiesofLies",
+	"twenty. thousand. bees.",
+	"they pirated this game. get the vbs-chan ready",
+	"so, i theorize that cranky is a block in disguise",
+	"Beatblock: Just The Facts",
+	"pull up with the fo fo",
+	"damn, cranky got moves",
+	"I JUST WANTED TO KNOW WHAT A SKULL MEANS... WHAT THE [font = censorblock]XXXX[font] DOES IT MEAN",
+	"Reminder: go to a shelter before writing last will or the rain will come",
+	"i lost my holy card, i got no mantle now",
+	"I want it to be beat, to be like block!",
+	"I have block and beat",
+	"King to G5",
+	"uhh, tonight you will get your dick ripped out. That doesn't sound good does it?", -- Penta: wtf
+	"the  uh you know.",
+	"2BEAT2BLOCK",
+	"Arbitrary Code Execution, or ACE for short, is the coolest way to mod your game with no mods.",
+	":flag_br:",
+	"manual breathing.",
+	"hahaha! 3 days.",
+	"sigmund",
+	"i put on my touke",
+	"IS THAT BUBBLETABBY-",
+	"I love this game!",
+	"I'm the beatblocker, catch me if you can!",
+	"i'm so bleak",
+	"holy FRICK! so aweomse!",
+	"@eren., piesoflies just found ANOTHER GAME CRASHING BUG!!! HOW EXPECTED!!! THIS MAN'S LIBRARY IS JUST BULL[font = censorblock]XXXX[font] IN A KETTLE!!!!!",
+	"Y'ALL WANNA C-B, Y'ALL WANNA ミ-ミ",
+	"eles falam que eu deveria parar de jogar beatblock... vou ficar jogando",
+	"they say i should stop playing beatblock... i'll keep playing",
+	"he who scraps and runs away... lives to see another day! skedaddles away",
+	"vro vlock yo veats",
+	"If I can get out of this, I'll take myself to Beatblock",
+	"Uhhh...",
+
+	-- rhymeswithpie
+	"WHAT DOES THE CAT REACT MEAN?????",
+	"No scammer is alone responsible for a single stepping stone along the spiral of progress. Attack the beast. Break the crypto.",
+	"#mod-ideas -> Splash Text: The Splashening",
+	"Also try Beatblock (Vanilla)",
+	"Also try Beatblock (Demo (Modded))",
+	"A pattern is a common arrangement of numbers with only one solution. Learning patterns is important because thinking wastes time. The two most famous patterns are 1-2-1 and 1-2-2-1. You should memorise these immediately.",
+	"In minesweeper, onechording is a technique where you can safely dig any tile adjacent to a one if the one has only one neighbor",
+	"oh god. oh fuck",
+	"Pentatrout (made of trout)",
+	"did existent dev do something",
+	-- "Cranky is dead. I killed him. He Died.",
+	"what does a skull mean", -- quote of pies of lies
+	"80 Interesting Beatblock Splashes: #7 Will Blow Your Dick Clean Off", -- Penta: wtf
+
+	-- mawl
+	"yoru",
+	"夜", -- cerdef
+	"she empress on my nose ring till I flow",
+	"sponsored by tung tung tung sahur",
+	"who the fuck is Mawl",
+	"bleefy chinglestrough",
+	"make that a splash text",
+	"a",
+	"i tried to ask {a girl|a guy|someone}: dang are you beatblock? cuz I wanna take a number, and hopefully it's your phone number, and they stabbed me 31 times",
+	"the {last splash was|next splash is} {a lie|the truth}",
+	"crankys pronouns are [glitchtextchangerate=5][glitchslow=100]garbled mess you'll figure it out",
+	"to crank or not to crank, that is the real question",
+	"work on your FUCKING levels",
+	"whenever I join a jury, it becomes a hung jury, wink wink\n[font=undocrash]I am very indecisive",
+	"my blood soaks into the floor (its birthday blood)", -- Penta: wtf
+	"i hate this game!",
+	"oh- thats not...",
+
+	-- miguelreal the idea
+	"Also try exploding in real life!",
+	"did nonexistent dev do something",
+	"DID YOU KNOW? beatblock was inspired by a true story about a guy named 'Craig Nkey' who was locked in an arena and forced to slap children named 'Bel Ock' while avoiding guys named 'Mi Knees' and kicking children named 'Ian Verse'",
+	"Jump",
+	"Spikes tend to kill you, this is not one of those times",
+
+	-- unity
+	"clamasmgdhs thechs: 5)3ghe splandushengin", -- Penta: no f:sexwords:king clue what drove unity to do this
+	"why so serious",
+	":thumbsup:", -- thumbsup, i dont think any font supports the emote version currently 👍
+	"manual blinking.",
+	"mrraoooww",
+	"yup yup {beatblock|cranky|tutorial|damoclism|huxley|commatose} is coderotted god save us all",
+
+	-- dps
+	"This is a canon bubbletabby-created splash, but it's only for modders!",
+
+	-- ayka47 AKA aykarain
+	"When sweeping mines, you should probably bring a broom.",
+	"PENTAS BEATTOOLS",
+	"🌸THIS GAME IS SPONSERED BY PENTA'S BEATTOOLS🌸",
+	"~WITH THE INTENT TO ENHANCE~",
+	"BEATMINE *explodes*",
+	"Splash Text: The Splashening", -- and unity
+	"Slash Tech: The Slashening",
+	"mace hats are slash tech",
+	"do you beat blocks or make beats blocked",
+[[
+[offset=-150]what is this a reference to
+[offset=-167]i meant the bees part
+[offset][font=terminalTall]cranky is the t
+[offset=150][font=rsUI]I didn't know cranky was on hrt
+[offset][font=terminalTall]?
+[offset=238][font=rsUI]mrrrow
+[offset=-148][font]i didnt know hrt was cranky
+[offset=-88]i didnt know i could become cranky with hrt
+[offset][font=terminalTall]which one do you want
+[offset=-158][font]i want to get cranky hrt
+]]
+}
+
+_G.the_splashening = the_splashening or {}
+the_splashening.splashes = the_splashening.splashes or {}
+the_splashening.splashes.total = splashes
+the_splashening.splashes.regular = helpers.copy(splashes)
+the_splashening.splashes.additional = additionalSplashes
+'''
+position = "before"
+target = "preload/splashes.lua"
+times = 1
+
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''log(splashes[#splashes])'''
+payload = '''
+-- +1 for this splash, +1 for the real totals splash
+table.insert(additionalSplashes, "There are " .. (#additionalSplashes + 2) .. " the_splashening modded splashes! Collect them all!")
+log(additionalSplashes[#additionalSplashes])
+
+the_splashening.splashes.added = helpers.copy(splashes)
+'''
+position = "after"
+target = "preload/splashes.lua"
+times = 1
+
+# Birthdays and date stuff ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''text = "Happy birthday, yeetyote!",'''
+payload = '''text = "Happy birthday, {yeetyote|Gotchfutchian}!",'''
+position = "at"
+target = "preload/splashes.lua"
+times = 1
+
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''text = "Happy birthday, Het!",'''
+payload = '''text = "{It's april fools guys trust me|Happy birthday, Het!}",'''
+position = "at"
+target = "preload/splashes.lua"
+times = 1
+
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''-- BiomanticBeast'''
+payload = '''
+-- Other The Splashening datespecific splashes
+{
+	text = "It's april fools guys trust me",
+	month = 3, day = 31,
+	birthday = true
+},
+{
+	text = "Merry {chrysler|crisis}!",
+	month = 12, day = 25,
+	birthday = true
+},
+
+-- The Splashening birthday ppl
+{
+	text = "Happy birthday, PiesofLies!",
+	month = 1, day = 8,
+	birthday = true
+},
+{
+	text = "Happy birthday, Red!",
+	month = 2, day = 29,
+	birthday = true
+},
+{
+	text = "Happy birthday, Kakadu!",
+	month = 3, day = 1,
+	birthday = true
+},
+{
+	text = "Happy birthday, Nittneuk!",
+	month = 3, day = 7,
+	birthday = true
+},
+{
+	text = "Happy birthday, Flowrence!",
+	month = 4, day = 24,
+	birthday = true
+},
+{
+	text = "Happy birthday, aykarain!",
+	month = 4, day = 28,
+	birthday = true
+},
+{
+	text = "Happy birthday, Pentatrate!",
+	month = 6, day = 14,
+	priority = math.huge, chance = 1 -- Yes, I am that petty
+},
+{
+	text = "Happy birthday, Mawl!",
+	month = 10, day = 2,
+	birthday = true
+},
+{
+	text = "Happy birthday, Unity!",
+	month = 10, day = 10,
+	birthday = true
+},
+{
+	text = "Happy birthday, Flare!",
+	month = 12, day = 27,
+	birthday = true
+},
+'''
+position = "before"
+target = "preload/splashes.lua"
+times = 1
+
+# Adds splashes to splash selector ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''for i,v in ipairs(savedata.options.aprilFools.noCranky and crankless or crankful) do'''
+payload = '''
+the_splashening.splashes.crankless = crankless
+the_splashening.splashes.crankful = crankful
+'''
+position = "before"
+target = "preload/splashes.lua"
+times = 1
+
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''for _,v in ipairs(datespecific) do'''
+payload = '''
+local datespecific2 = {}
+for _, v in pairs(datespecific) do table.insert(datespecific2, v.text) end
+the_splashening.splashes.datespecific = datespecific2
+
+the_splashening.splashes.specialConditionLib = specialCondition
+'''
+position = "before"
+target = "preload/splashes.lua"
+times = 1
+
+# Adds splashes to randomiser ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''
+if type(num) ~= "number" then num = nil end
+
+local splash
+if not num and splashes.dateSpecificChance and math.random() < splashes.dateSpecificChance then
+	splash = splashes.dateSpecific
+else
+	local pool = {}
+
+	for index, value in ipairs(splashes) do
+		table.insert(pool, value)
+	end
+	-- special condition ones (not date based)
+	for _, value in pairs(specialCondition) do
+		if value.cond() then
+			if value.init ~= nil then
+				value.init(value)
+			end
+			if value.render ~= nil then
+				table.insert(pool, value)
+			else
+				table.insert(pool, value.text)
+			end
+		end
+	end
+	splash = pool[num or math.random(#pool)]
+end
+
+if math.random(1, 8192) == 1 then
+	splash = "[colour=2]You found the shiny splash text!"
+'''
+payload = '''
+local splash
+if type(num) == "string" then
+	splash = num
+else
+	local splashening = mods and mods.the_splashening and mods.the_splashening.config and mods.the_splashening.config.moreSplashes
+
+	if type(num) ~= "number" then
+		num = nil
+	end
+
+	local pool = {}
+	-- special condition ones (not date based)
+	for _, value in pairs(specialCondition) do
+		if value.cond() then
+			if value.init ~= nil then
+				value.init(value)
+			end
+			if value.render ~= nil then
+				table.insert(pool, value)
+			else
+				table.insert(pool, value.text)
+			end
+		end
+	end
+
+	if num and num ~= 1 then
+		-- num == 1: shiny
+		-- num == 2: real total splashes
+		-- num <= #splashes + 2: regular + cranky status splashes
+		-- num <= #splashes + #pool + 2
+		-- num <= #splashes + #additionalSplashes + 2: additional splashes
+
+		if (num <= 1 or num % 1 ~= 0) then
+			num = nil -- idiot check
+		else
+			if splashening then
+				if num and num > #splashes + #pool + #additionalSplashes + 2 then num = nil end
+			else
+				if num and num > #splashes + #pool + 1 then num = nil end
+			end
+		end
+	end
+
+	if not num then -- generate random if unset
+		if splashes.dateSpecificChance and math.random() < splashes.dateSpecificChance then
+			splash = splashes.dateSpecific
+		else
+			if not splashening or math.random() < (#splashes + #pool) / (#splashes + #pool + #additionalSplashes + 1) then
+				num = math.random(#splashes + #pool) + 2
+			else
+				num = #splashes + #pool + 2 + math.random(#additionalSplashes) + 1
+				if num == #splashes + #pool + 2 + #additionalSplashes + 1 then
+					num = 2 -- real total splashes
+				end
+			end
+		end
+		if math.random(1, 8192) == 1 then
+			num = 1 -- shiny splash
+		end
+	end
+
+	if not splash then
+		if num == 1 then
+			splash = "[colour=2]You found the shiny splash text!"
+		elseif splashening then
+			if num == 2 then
+				splash = "There are actually " .. (
+
+					-- the base splashes,
+					#splashes
+					-- +1 for this one being added right now
+					-- +1 for the shiny splash in splashes.gen
+					+ 2
+					-- include the date specifics
+					+ #datespecific
+					+ #specialCondition
+					-- add both cranky AND nocranky in (one has beed added to splashes already)
+					+ (savedata.options.aprilFools.noCranky and #crankful or #crankless)
+
+					-- The Splashening Splashes
+					+ #additionalSplashes
+
+				) .. " total modded and vanilla splashes! Collect them all!"
+			elseif num <= #splashes + 2 then
+				splash = splashes[num - 2]
+			elseif num <= #splashes + #pool + 2 then
+				splash = pool[num - 2 - #splashes]
+			else
+				splash = additionalSplashes[num - 2 - #splashes - #pool]
+			end
+		else
+			if num <= #splashes + 1 then
+				splash = splashes[num - 1]
+			elseif num <= #splashes + #pool + 1 then
+				splash = pool[num - 1 - #splashes]
+			end
+		end
+		if not splash then modlog(mods.the_splashening, "Please share this info with penta if you see this and your game crashes i guess", splash, num, #splashes + 1, #splashes + #pool + 2, mods and mods.the_splashening and mods.the_splashening.config and mods.the_splashening.config.moreSplashes) end
+	end
+'''
+position = "at"
+target = "preload/splashes.lua"
+times = 1
+
+# Splash selector ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''
+love.graphics.print(version, project.res.cx * 2 - fonts.digitalDisco:getWidth(version) - 10 ,6 + self.logoY )
+color()
+'''
+payload = '''utilitools.files.the_splashening.splashes.imgui()'''
+position = "after"
+target = "states/Menu.lua"
+times = 1
+
+# Crash diagnosis patch ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====
+# Code by Kakadu, modified
+[[patches]]
+[patches.pattern]
+match_indent = true
+pattern = '''st:setUpdate(function(self,dt)'''
+payload = '''
+    self.splash = splashes.gen()
+'''
+position = "after"
+target = "states/Menu.luaTURN THIS PATCH OFF"
