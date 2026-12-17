@@ -15,7 +15,7 @@ local additionalSplashes = {
 	"now thats quality!",
 	"Sync your levels!",
 	"æ",
-	"me witnessing horrors beyond my comprehension {i dont get it}",
+	"me witnessing horrors beyond my comprehension (i dont get it)",
 	"You never... FREAKING... LISTEEEEEENN!!!!!",
 	"Up, down, up, down, beat your lemon-blocks!",
 	"Urgh, Curse You!",
@@ -219,7 +219,7 @@ match_indent = true
 pattern = '''log(splashes[#splashes])'''
 payload = '''
 -- +1 for this splash, +1 for the real totals splash
-table.insert(additionalSplashes, "There are " .. (#additionalSplashes + 2) .. " the_splashening modded splashes! Collect them all!")
+table.insert(additionalSplashes, "There are " .. (#additionalSplashes + 2) .. " The Splashening modded splashes! Collect them all!")
 log(additionalSplashes[#additionalSplashes])
 
 the_splashening.splashes.added = helpers.copy(splashes)
